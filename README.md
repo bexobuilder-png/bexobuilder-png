@@ -1,16 +1,14 @@
-## Hi there 👋
+# BexoBD
 
-<!--
-**bexobuilder-png/bexobuilder-png** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Dropshipping and reselling platform for Bangladesh. Resellers browse the
+catalogue, set their own price, and earn the profit on every order —
+no stock to hold, no delivery to arrange.
 
-Here are some ideas to get you started:
+- **Store:** [bexobd.online](https://bexobd.online)
+- **Learn:** Dropshipping Academy BD — course site teaching dropshipping
+  and reselling in Bangla (see the `DropshippingAcademy-Bd` repo).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Built by [@mr-10](https://github.com/mr-10) ·
+Portfolio account: [@rakib007q](https://github.com/rakib007q)
+
+Jashore, Bangladesh
